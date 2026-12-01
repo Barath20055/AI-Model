@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "AIoT Smart Industry Platform",
+  "short_name": "AIoT Industry",
+  "description": "Smart industry machine monitoring dashboard",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#edf3f8",
+  "theme_color": "#0f1f35",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

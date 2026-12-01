@@ -1,0 +1,11 @@
+﻿AIoT Smart Industry Platform - Frontend Build Output
+
+Build tool: Vite 5.4.21
+Status: successful
+Modules transformed: 2379
+Generated files:
+- dist/index.html (0.68 kB)
+- dist/assets/index-B-i5DexY.css (14.17 kB)
+- dist/assets/index-B-i5DexY.js (554.40 kB)
+
+Note: Vite reported a bundle-size warning for the JavaScript chunk, but the production build completed successfully.
